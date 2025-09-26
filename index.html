@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos e Tipos de Auditoria</title>
+    <style>
+        /* Design Geral: Roxo e Branco, Centralizado */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f7f3ff; /* Fundo Lilás Claro */
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2, h3 {
+            color: #4B0082; /* Roxo Escuro */
+            text-align: center;
+        }
+
+        h2 {
+            border-bottom: 2px solid #8A2BE2;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        /* Tabelas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #E6E6FA;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #E6E6FA; /* Lilás Claro */
+            color: #4B0082;
+            font-weight: bold;
+        }
+
+        /* Seção de Perguntas */
+        .header-perguntas {
+            background-color: #8A2BE2; /* Roxo Médio */
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        
+        .header-perguntas h2 {
+            color: white;
+            border-bottom: none;
+            margin: 0 0 5px 0;
+        }
+
+        /* Estilo da Pergunta e Resposta */
+        .question-box {
+            margin-bottom: 15px;
+            padding: 15px;
+            border: 1px solid #8A2BE2;
+            border-radius: 8px;
+            background-color: #FFFFFF;
+        }
+        
+        .question-text {
+            font-weight: bold;
+            color: #4B0082;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .toggle-button {
+            background-color: #8A2BE2; /* Roxo Médio */
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+        }
+        
+        .toggle-button:hover {
+            background-color: #6A1B9A; /* Roxo Mais Escuro no hover */
+        }
+
+        .answer-text {
+            display: none;
+            margin-top: 10px;
+            padding: 15px;
+            border-left: 5px solid #4B0082;
+            background-color: #E6E6FA; /* Lilás Claro */
+            color: #333;
+            border-radius: 5px;
+        }
+        
+        .answer-text.visible {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h1>Fundamentos e Tipos de Auditoria</h1>
+
+        <p style="text-align: center; color: #8A2BE2; font-style: italic;">
+            Uma visão abrangente sobre o papel da Auditoria no controle e na governança corporativa.
+        </p>
+
+        <hr style="border: 1px solid #E6E6FA;">
+
+        <h2>Conceito Rápido</h2>
+        
+        <p>A auditoria é uma função essencial de controle e governança em qualquer organização. Seu principal objetivo é fornecer uma opinião independente sobre a adequação e a fidedignidade das informações, sejam elas financeiras, operacionais, ou de conformidade, garantindo que os processos estejam em conformidade com critérios estabelecidos (normas, leis, políticas internas, etc.).</p>
+
+        <h2>Os Pilares da Auditoria</h2>
+
+        <table>
+            <tr>
+                <th>Conceito</th>
+                <th>Descrição Rápida</th>
+            </tr>
+            <tr>
+                <td>Materialidade</td>
+                <td>É o valor ou natureza de uma omissão ou distorção que pode influenciar a decisão dos usuários das demonstrações financeiras. O auditor foca nos itens "materialmente relevantes".</td>
+            </tr>
+            <tr>
+                <td>Risco de Auditoria</td>
+                <td>O risco de o auditor emitir uma opinião inadequada quando as demonstrações financeiras contêm distorções relevantes. O planejamento é sempre focado em minimizar esse risco.</td>
+            </tr>
+            <tr>
+                <td>Evidência de Auditoria</td>
+                <td>Toda a informação utilizada pelo auditor para chegar às conclusões em que se baseia a sua opinião. Deve ser suficiente e apropriada.</td>
+            </tr>
+            <tr>
+                <td>Independência</td>
+                <td>O auditor deve ser independente da entidade auditada, tanto na aparência quanto na atitude mental, para garantir a objetividade do seu trabalho.</td>
+            </tr>
+        </table>
+
+        <h2>Tipos de Auditoria e Metodologias</h2>
+
+        <table>
+            <tr>
+                <th>Tipo</th>
+                <th>Foco Principal</th>
+                <th>Metodologia Comum</th>
+            </tr>
+            <tr>
+                <td>Auditoria Financeira (Externa)</td>
+                <td>Expressar uma opinião sobre se as demonstrações contábeis estão livres de distorções e em conformidade com as normas contábeis.</td>
+                <td>Testes de detalhes, análise de saldos e uso da ABR (Auditoria Baseada em Riscos).</td>
+            </tr>
+            <tr>
+                <td>Auditoria Interna (SUCORICON)</td>
+                <td>Avaliação independente e objetiva do sistema de Controles Internos, gestão de riscos e processos de governança da própria organização.</td>
+                <td>Totalmente focada na Auditoria Baseada em Riscos (ABR) para priorização.</td>
+            </tr>
+            <tr>
+                <td>Auditoria Operacional</td>
+                <td>Avaliação da eficiência e eficácia das operações, buscando melhoria de processos, economia e produtividade.</td>
+                <td>Foco em fluxos de trabalho, benchmarking e análise de recursos.</td>
+            </tr>
+            <tr>
+                <td>Auditoria de Conformidade (Compliance)</td>
+                <td>Verificação se a entidade está cumprindo leis, regulamentos, políticas internas e termos de contratos.</td>
+                <td>Exame de documentos e procedimentos para verificar a aderência às normas.</td>
+            </tr>
+        </table>
+        
+        <h3>O Foco no Risco e Controle (Baseado no Quadro)</h3>
+        <p>As abordagens modernas de auditoria, como a Auditoria Baseada em Riscos (ABR), direcionam os esforços para os pontos mais vulneráveis da organização. Se os Controles Internos forem robustos, o auditor pode aumentar a confiança neles e, consequentemente, reduzir o volume de Testes Substantivos (como inventários e confirmações), focando a energia onde o risco é maior.</p>
+
+        <hr style="border: 1px solid #E6E6FA;">
+
+        <div class="header-perguntas">
+            <h2>20 Perguntas-Chave de Auditoria</h2>
+            <p>Focadas nos termos e fundamentos apresentados no conteúdo e no quadro.</p>
+        </div>
+
+        <div id="perguntas-container">
+            <div class="question-box">
+                <span class="question-text">1. Qual a função principal dos "Testes Substantivos" na metodologia de auditoria tradicional?</span>
+                <button class="toggle-button" id="button-1" onclick="toggleAnswer(1)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-1">Coletar provas diretas sobre os saldos de contas e transações para detectar se as demonstrações financeiras contêm distorções relevantes.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">2. O que representa a sigla "SUCORICON" no contexto da Auditoria Interna, conforme o quadro?</span>
+                <button class="toggle-button" id="button-2" onclick="toggleAnswer(2)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-2">SUCORICON significa Sistema Único de Controles, Riscos e Conformidade, ou um sistema que abrange os três pilares de atuação da Auditoria Interna.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">3. Na Auditoria Baseada em Riscos (ABR), qual o princípio de alocação de recursos que o quadro sugere com a frase "AUDITAR ONDE ESTÁ MAIS"?</span>
+                <button class="toggle-button" id="button-3" onclick="toggleAnswer(3)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-3">Significa auditar os processos, áreas ou saldos que possuem o maior Risco (combinação de Oportunidades e Impacto), priorizando a atenção do auditor.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">4. Se o "CONTROLE INTERNO FOR BOM", como a Auditoria Baseada em Controles permite que o auditor adapte a execução do trabalho?</span>
+                <button class="toggle-button" id="button-4" onclick="toggleAnswer(4)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-4">O auditor pode aumentar sua confiança no controle interno e, consequentemente, reduzir o volume (extensão) dos Testes Substantivos que seriam aplicados.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">5. Quais são os dois principais procedimentos mencionados no quadro para a Auditoria Substantiva?</span>
+                <button class="toggle-button" id="button-5" onclick="toggleAnswer(5)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-5">Inventário (contagem física de ativos) e Confirmação (obtenção de evidência direta de terceiros).</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">6. Qual o foco principal de análise da Auditoria Baseada em Riscos (ABR), segundo o quadro?</span>
+                <button class="toggle-button" id="button-6" onclick="toggleAnswer(6)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-6">Analisar as Oportunidades (probabilidade) e o Impacto (consequência) dos riscos.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">7. O que a Auditoria Baseada em Controles busca garantir em relação aos "processos estabelecidos"?</span>
+                <button class="toggle-button" id="button-7" onclick="toggleAnswer(7)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-7">Busca dar Confiança nos processos estabelecidos, utilizando o Controle Interno como base para a auditoria.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">8. A Auditoria Interna, com foco em "Gerenc. e ... de riscos", tem como um de seus objetivos dar que tipo de "Garantia à alta administração"?</span>
+                <button class="toggle-button" id="button-8" onclick="toggleAnswer(8)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-8">Garantia de que os riscos da organização estão sendo adequadamente gerenciados.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">9. Qual o procedimento da Auditoria Substantiva que envolve a comparação de dados e índices com expectativas ou períodos anteriores?</span>
+                <button class="toggle-button" id="button-9" onclick="toggleAnswer(9)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-9">Revisão Analítica de Dados (ou Procedimentos Analíticos).</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">10. O conceito de "Planejamento baseado em riscos" é fundamental para qual tipo de auditoria, conforme a menção no quadro?</span>
+                <button class="toggle-button" id="button-10" onclick="toggleAnswer(10)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-10">Auditoria Baseada em Riscos (ABR).</div>
+            </div>
+            
+            <div class="question-box">
+                <span class="question-text">11. No contexto do SUCORICON, o que o elemento "Conformidade" (CON) envolve na prática?</span>
+                <button class="toggle-button" id="button-11" onclick="toggleAnswer(11)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-11">Envolve a verificação e a garantia de que a entidade está cumprindo as leis, regulamentos, políticas internas e códigos de ética aplicáveis.</div>
+            </div>
+            
+            <div class="question-box">
+                <span class="question-text">12. Qual a principal diferença entre os "Testes Substantivos" e os "Testes de Controle"?</span>
+                <button class="toggle-button" id="button-12" onclick="toggleAnswer(12)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-12">Os Testes de Controle avaliam a eficácia de um controle (ex: se a aprovação de despesa funciona); os Testes Substantivos avaliam se o saldo final (ex: despesa total) está correto.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">13. Qual é o risco que o auditor deve sempre procurar minimizar por meio de um bom planejamento baseado em riscos?</span>
+                <button class="toggle-button" id="button-13" onclick="toggleAnswer(13)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-13">O Risco de Auditoria, que é o risco de o auditor emitir uma opinião inadequada quando as demonstrações financeiras contêm distorções relevantes.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">14. Qual o elemento no quadro que o auditor usa para focar o seu trabalho naquilo que realmente pode influenciar a decisão dos usuários?</span>
+                <button class="toggle-button" id="button-14" onclick="toggleAnswer(14)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-14">Materialidade.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">15. A ABR sugere que, ao avaliar riscos, o auditor deve "Analisar usos..." e o quê mais?</span>
+                <button class="toggle-button" id="button-15" onclick="toggleAnswer(15)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-15">Deve "Analisar usos" e "provas de risco", ou seja, evidências de que os riscos estão sendo mitigados e como os recursos estão sendo empregados.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">16. O que o auditor interno oferece à organização ao atuar no "SUCORICON"?</span>
+                <button class="toggle-button" id="button-16" onclick="toggleAnswer(16)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-16">Oferece um serviço independente e objetivo de avaliação e consultoria, voltado a aprimorar as operações e agregar valor.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">17. Qual a principal característica da evidência obtida por "Confirmação" na Auditoria Substantiva?</span>
+                <button class="toggle-button" id="button-17" onclick="toggleAnswer(17)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-17">É uma evidência de alta confiabilidade, pois é obtida diretamente de uma fonte externa e independente (um terceiro).</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">18. Na "Auditoria Baseada em Controles", qual é a principal condição para que o controle interno sirva como uma "boa base para a auditoria"?</span>
+                <button class="toggle-button" id="button-18" onclick="toggleAnswer(18)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-18">Que o Controle Interno seja efetivo, ou seja, que ele realmente funcione e previna ou detecte distorções.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">19. Além da "Confirmação" e do "Inventário", a Auditoria Substantiva usa outros métodos para obter o que chamamos genericamente de:</span>
+                <button class="toggle-button" id="button-19" onclick="toggleAnswer(19)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-19">Evidência de Auditoria.</div>
+            </div>
+
+            <div class="question-box">
+                <span class="question-text">20. Como a abordagem de "Planejamento baseado em riscos" afeta o escopo (o que será auditado) do trabalho?</span>
+                <button class="toggle-button" id="button-20" onclick="toggleAnswer(20)">Mostrar Resposta</button>
+                <div class="answer-text" id="answer-20">O escopo é direcionado: mais atenção e recursos são alocados para as áreas de maior risco, enquanto áreas de baixo risco recebem menos atenção (AUDITAR ONDE ESTÁ MAIS RISCO).</div>
+            </div>
+            </div>
+
+        <script>
+            function toggleAnswer(id) {
+                var answer = document.getElementById('answer-' + id);
+                var button = document.getElementById('button-' + id);
+                if (answer.classList.contains('visible')) {
+                    answer.classList.remove('visible');
+                    button.textContent = 'Mostrar Resposta';
+                } else {
+                    answer.classList.add('visible');
+                    button.textContent = 'Ocultar Resposta';
+                }
+            }
+        </script>
+
+    </div>
+</body>
+</html>
